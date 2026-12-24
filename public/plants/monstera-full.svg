@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <ellipse cx="60" cy="107" rx="26" ry="5" fill="#E6DDD0" />
+  <path d="M40 82 L44 105 C44.5 107 47 108 60 108 C73 108 75.5 107 76 105 L80 82 Z" fill="#C97B5D" stroke="#4A3F35" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="36" y="75" width="48" height="9" rx="4" fill="#D98C6E" stroke="#4A3F35" stroke-width="2.4" />
+  <path d="M42 75 Q60 69 78 75" fill="#7A5C48" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Stems -->
+  <path d="M56 74 Q45 55 40 42" stroke="#4F7751" stroke-width="3" stroke-linecap="round" />
+  <path d="M60 74 Q60 50 60 32" stroke="#4F7751" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M64 74 Q75 56 80 44" stroke="#4F7751" stroke-width="3" stroke-linecap="round" />
+  <!-- Left leaf -->
+  <path d="M40 42 C25 36 24 58 39 59 C50 60 53 47 40 42 Z" fill="#79A372" stroke="#4A3F35" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Right leaf -->
+  <path d="M80 44 C94 38 96 58 81 60 C70 61 67 48 80 44 Z" fill="#689665" stroke="#4A3F35" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Big center fenestrated monstera leaf -->
+  <path d="M60 15 C42 15 39 36 48 45 C54 50 66 50 72 45 C81 36 78 15 60 15 Z" fill="#5D8C5B" stroke="#4A3F35" stroke-width="2.3" stroke-linejoin="round" />
+  <!-- Leaf vein & fenestration slits -->
+  <path d="M60 20 L60 44" stroke="#4A3F35" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M46 28 L54 30" stroke="#F7F3EA" stroke-width="3" stroke-linecap="round" />
+  <path d="M74 28 L66 30" stroke="#F7F3EA" stroke-width="3" stroke-linecap="round" />
+  <path d="M48 37 L55 38" stroke="#F7F3EA" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M72 37 L65 38" stroke="#F7F3EA" stroke-width="2.6" stroke-linecap="round" />
+</svg>

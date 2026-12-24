@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <ellipse cx="60" cy="107" rx="26" ry="5" fill="#E6DDD0" />
+  <path d="M40 82 L44 105 C44.5 107 47 108 60 108 C73 108 75.5 107 76 105 L80 82 Z" fill="#C97B5D" stroke="#4A3F35" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="36" y="75" width="48" height="9" rx="4" fill="#D98C6E" stroke="#4A3F35" stroke-width="2.4" />
+  <path d="M42 75 Q60 69 78 75" fill="#7A5C48" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Multiple leafy stems -->
+  <path d="M56 74 Q50 56 48 40" stroke="#688B63" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M60 74 Q60 54 60 35" stroke="#688B63" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M64 74 Q70 57 72 42" stroke="#688B63" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Narrow sage leaves -->
+  <path d="M54 65 Q42 58 40 50 Q48 53 56 63" fill="#9BB692" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <path d="M66 65 Q78 58 80 50 Q72 53 64 63" fill="#88A67F" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <!-- Early purple buds -->
+  <ellipse cx="48" cy="39" rx="3.5" ry="5" fill="#A589C1" stroke="#4A3F35" stroke-width="1.8" />
+  <ellipse cx="60" cy="34" rx="4" ry="6" fill="#9678B8" stroke="#4A3F35" stroke-width="1.8" />
+  <ellipse cx="72" cy="41" rx="3.5" ry="5" fill="#A589C1" stroke="#4A3F35" stroke-width="1.8" />
+</svg>

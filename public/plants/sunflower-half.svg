@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <ellipse cx="60" cy="107" rx="26" ry="5" fill="#E6DDD0" />
+  <path d="M40 82 L44 105 C44.5 107 47 108 60 108 C73 108 75.5 107 76 105 L80 82 Z" fill="#C97B5D" stroke="#4A3F35" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="36" y="75" width="48" height="9" rx="4" fill="#D98C6E" stroke="#4A3F35" stroke-width="2.4" />
+  <path d="M42 75 Q60 69 78 75" fill="#7A5C48" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Taller stem -->
+  <path d="M60 74 Q57 54 61 36" stroke="#5A7D52" stroke-width="3.2" stroke-linecap="round" />
+  <!-- Leaves -->
+  <path d="M59 61 Q42 52 38 61 Q44 70 59 64" fill="#8FB37C" stroke="#4A3F35" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M60 52 Q77 43 81 52 Q75 61 60 55" fill="#7AA169" stroke="#4A3F35" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Closed/opening sunflower bud -->
+  <circle cx="61" cy="33" r="8" fill="#E9B949" stroke="#4A3F35" stroke-width="2.2" />
+  <path d="M53 35 Q61 44 69 35 Q61 38 53 35 Z" fill="#6D9165" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <path d="M57 26 L61 21 L65 26" stroke="#4A3F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <ellipse cx="60" cy="107" rx="26" ry="5" fill="#E6DDD0" />
+  <path d="M40 82 L44 105 C44.5 107 47 108 60 108 C73 108 75.5 107 76 105 L80 82 Z" fill="#C97B5D" stroke="#4A3F35" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="36" y="75" width="48" height="9" rx="4" fill="#D98C6E" stroke="#4A3F35" stroke-width="2.4" />
+  <path d="M42 75 Q60 69 78 75" fill="#7A5C48" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Stems -->
+  <path d="M55 74 Q48 52 44 28" stroke="#688B63" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M60 74 Q60 48 60 20" stroke="#688B63" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M65 74 Q72 52 76 30" stroke="#688B63" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Base leaves -->
+  <path d="M54 66 Q41 60 37 51 Q46 54 55 64" fill="#9BB692" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <path d="M66 66 Q79 60 83 51 Q74 54 65 64" fill="#88A67F" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <!-- Lavender flower spikes -->
+  <g stroke="#4A3F35" stroke-width="1.8" fill="#9D7EC2">
+    <ellipse cx="44" cy="26" rx="4" ry="4.5" />
+    <ellipse cx="42" cy="33" rx="3.8" ry="4" />
+    <ellipse cx="47" cy="33" rx="3.8" ry="4" />
+    <ellipse cx="45" cy="40" rx="4" ry="4" />
+    <ellipse cx="60" cy="18" rx="4.2" ry="5" />
+    <ellipse cx="57" cy="25" rx="4" ry="4.2" />
+    <ellipse cx="63" cy="25" rx="4" ry="4.2" />
+    <ellipse cx="57" cy="32" rx="4" ry="4.2" />
+    <ellipse cx="63" cy="32" rx="4" ry="4.2" />
+    <ellipse cx="60" cy="39" rx="4" ry="4.2" />
+    <ellipse cx="76" cy="28" rx="4" ry="4.5" />
+    <ellipse cx="73" cy="35" rx="3.8" ry="4" />
+    <ellipse cx="78" cy="35" rx="3.8" ry="4" />
+    <ellipse cx="75" cy="42" rx="4" ry="4" />
+  </g>
+</svg>

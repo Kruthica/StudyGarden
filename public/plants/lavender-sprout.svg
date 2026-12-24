@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <ellipse cx="60" cy="107" rx="26" ry="5" fill="#E6DDD0" />
+  <path d="M40 82 L44 105 C44.5 107 47 108 60 108 C73 108 75.5 107 76 105 L80 82 Z" fill="#C97B5D" stroke="#4A3F35" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="36" y="75" width="48" height="9" rx="4" fill="#D98C6E" stroke="#4A3F35" stroke-width="2.4" />
+  <path d="M42 75 Q60 69 78 75" fill="#7A5C48" stroke="#4A3F35" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Slender lavender sprout -->
+  <path d="M60 74 Q58 63 55 54" stroke="#688B63" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M60 74 Q62 63 65 55" stroke="#688B63" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M55 55 Q49 48 52 44 Q57 48 56 56" fill="#9BB692" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+  <path d="M65 56 Q71 49 68 45 Q63 49 64 57" fill="#88A67F" stroke="#4A3F35" stroke-width="2" stroke-linejoin="round" />
+</svg>
