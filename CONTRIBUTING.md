@@ -2,7 +2,7 @@
 
 You can work on the timer, garden, history, accessibility and documentation without a Supabase account. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md). For sensitive reports, use [SECURITY.md](SECURITY.md).
 
-Try the [live Guest Solo demo](https://studygarden-inky.vercel.app/) before installing anything. Use the 10-second timer to see a session from start to finish. You can compare the published app with your local changes in separate tabs.
+Try the [live demo](https://studygarden-inky.vercel.app/) before installing anything. Use the 10-second timer to see a session from start to finish. You can compare the published app with your local changes in separate tabs.
 
 ## Choose an issue
 
@@ -30,14 +30,14 @@ npm run dev
 Open the URL printed by Vite. Choose **Continue as guest → Study Solo → 10 sec test → Start Focus**. After ten seconds, look for one new full bloom in **Your Garden** and a completed session in **Streak & History**.
 
 - **App structure** — UI lives in `src/components/`, styles in `src/styles/`, helpers in `src/utils/`, and plant illustrations in `public/plants/`.
-- **Optional features** — For sign-in or room work, follow the [README setup](README.md) using a separate development Supabase project. Treat every `VITE_` variable as public. Never include a service role key, private tokens, real invite links or user data in a change or screenshot.
+- **Optional features** — For sign-in or room work, follow [Run StudyGarden with your own Supabase project](docs/supabase.md). Treat every `VITE_` variable as public. Never include a service role key, private tokens, real invite links or user data in a change or screenshot.
 - **Audio** — The MP3 is optional. See [local audio setup](public/audio/README.md). Keep local recordings out of commits.
 
 ## Setup help
 
 - **Wrong Node version** — Check `node -v`. If you use nvm, run `nvm install` and `nvm use` from the checkout. The [.nvmrc](.nvmrc) file selects the same Node version as CI.
 - **Vite opens a different port** — Use the address printed in your terminal. Update the redirect URL in your own Supabase project if you are testing sign-in.
-- **Missing audio or sign-in configuration** — Guest Solo works without either. Use the 10-second preset to check your installation.
+- **Missing audio or sign-in configuration** — Guest Solo works without either. For sign-in problems, see [Supabase troubleshooting](docs/supabase.md#troubleshooting).
 - **Still stuck?** [Ask for setup help](https://github.com/Kruthica/StudyGarden/issues/new?template=question.yml). Share the failing step and a redacted error message.
 
 ## Check your change
