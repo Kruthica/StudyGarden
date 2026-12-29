@@ -6,6 +6,16 @@ StudyGarden is a calm, sketchbook-inspired focus timer for college students. Fin
 
 ---
 
+## Contribute to StudyGarden
+
+**Elite Coders Winter of Code 2027** contributions start **January 16, 2027**.
+Project admin [@Kruthica](https://github.com/Kruthica) maintains the
+[event milestone](https://github.com/Kruthica/StudyGarden/milestone/1).
+
+- [Find an unassigned starter issue](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027+label%3A%22good+first+issue%22+no%3Aassignee) or [browse all woc-2027 issues](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027).
+- [Read the contribution guide](CONTRIBUTING.md) for assignment, setup, checks and pull requests.
+- Review the [Code of Conduct](CODE_OF_CONDUCT.md) and [security reporting instructions](SECURITY.md).
+
 ## Features
 
 ### Welcome, Auth & Mode Selection
@@ -33,8 +43,10 @@ StudyGarden is a calm, sketchbook-inspired focus timer for college students. Fin
 
 ### 1. Install and run (Guest Solo mode works immediately)
 
+Use Node.js 24 with npm. Guest Solo needs no account or environment variables.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -101,3 +113,7 @@ npm run preview
 - [ ] **Shared Garden & Streak**: When the timer reaches `00:00`, both users' avatar plants appear in Shared Room Garden and count toward each user's personal streak.
 - [ ] **Early Leave Isolation**: Start another session; User B clicks `Leave session early`. Verify User B gets a sprout while User A's timer finishes normally.
 - [ ] **Host Transfer, Kick & Code Reset**: Host resets invite code (old code stops working), removes a member, and leaves room (host role transfers to another member).
+
+## License
+
+StudyGarden is available under the [MIT License](LICENSE).
