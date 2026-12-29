@@ -56,7 +56,7 @@ export default function StreakAndHistory({ sessions, isGuest }) {
         </p>
       ) : (
         <>
-          <ul className="history-list">
+          <ul id="history-list" className="history-list">
             {visibleSessions.map((item) => {
               const plantMeta = getPlantById(item.type);
               const isFull = item.stage === 'full' || item.outcome === 'completed';
@@ -88,6 +88,8 @@ export default function StreakAndHistory({ sessions, isGuest }) {
             <button
               type="button"
               className="btn btn-secondary btn-compact history-toggle-btn"
+              aria-expanded={showAll}
+              aria-controls="history-list"
               onClick={() => setShowAll((prev) => !prev)}
             >
               {showAll
