@@ -2,6 +2,8 @@
 
 You can work on the timer, garden, history, accessibility and documentation without a Supabase account. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md). For sensitive reports, use [SECURITY.md](SECURITY.md).
 
+Try the [live Guest Solo demo](https://studygarden-inky.vercel.app/) before installing anything. Use the 10-second timer to see a session from start to finish. You can compare the published app with your local changes in separate tabs.
+
 ## Choose an issue
 
 **Elite Coders Winter of Code 2027** contributions start **January 16, 2027**. You can explore the app and set up your fork ahead of time. Follow the organizers’ rules for participation and eligibility.
@@ -40,7 +42,9 @@ Open the URL printed by Vite. Choose **Continue as guest → Study Solo → 10 s
 
 ## Check your change
 
-Run the same checks as GitHub Actions from the project root.
+GitHub Actions installs dependencies, runs the tests and builds the app on pull requests into `main` and on pushes to `main`. If a check fails, open **Checks** in your pull request and expand the failed step to see the error. Vercel publishes the live demo from `main`.
+
+To run the checks locally after `npm ci`, use these commands from the project root.
 
 ```sh
 npm test

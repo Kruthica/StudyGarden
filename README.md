@@ -6,6 +6,10 @@
 
 StudyGarden is a calm, sketchbook-inspired focus timer for college students. Finish focus sessions to grow hand-drawn plants in your personal garden—solo as a guest or synced with an account—or join a live study room with friends via Supabase.
 
+**[Try the live demo](https://studygarden-inky.vercel.app/)** · [Find a starter issue](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027+label%3A%22good+first+issue%22+no%3Aassignee) · [Contribution guide](CONTRIBUTING.md)
+
+Choose **Continue as guest → Study Solo → 10 sec test → Start Focus** to grow your first plant. The demo saves your garden in this browser. Sign-in and shared rooms require a separate Supabase setup.
+
 ---
 
 ## Contribute to StudyGarden
@@ -14,7 +18,7 @@ StudyGarden is a calm, sketchbook-inspired focus timer for college students. Fin
 Project admin [@Kruthica](https://github.com/Kruthica) maintains the
 [event milestone](https://github.com/Kruthica/StudyGarden/milestone/1).
 
-- [Find an unassigned starter issue](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027+label%3A%22good+first+issue%22+no%3Aassignee) or [browse all woc-2027 issues](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027).
+- [Browse all woc-2027 issues](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027).
 - [Read the contribution guide](CONTRIBUTING.md) for assignment, setup, checks and pull requests.
 - Review the [Code of Conduct](CODE_OF_CONDUCT.md) and [security reporting instructions](SECURITY.md).
 
