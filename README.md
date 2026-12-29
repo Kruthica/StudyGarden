@@ -8,7 +8,7 @@ StudyGarden is a calm, sketchbook-inspired focus timer for college students. Fin
 
 **[Try the live demo](https://studygarden-inky.vercel.app/)** · [Find a starter issue](https://github.com/Kruthica/StudyGarden/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027+label%3A%22good+first+issue%22+no%3Aassignee) · [Contribution guide](CONTRIBUTING.md)
 
-Choose **Continue as guest → Study Solo → 10 sec test → Start Focus** to grow your first plant. The demo saves your garden in this browser. Sign-in and shared rooms require a separate Supabase setup.
+Choose **Continue as guest → Study Solo → 10 sec test → Start Focus** to grow your first plant. Guests save their garden in this browser. Sign in on the live site to sync your garden or join a shared room.
 
 ---
 
@@ -58,26 +58,9 @@ npm run dev
 
 Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-### 2. Enable Sign-In, Cloud Sync & Study Together (Supabase)
+### 2. Set up sign-in, sync and rooms locally
 
-1. Create a free project at [supabase.com](https://supabase.com).
-2. Open **SQL Editor** in your Supabase dashboard and run the entire contents of `supabase/schema.sql`.
-3. In **Authentication → URL Configuration**, add your local/production URL (e.g., `http://localhost:5173/**`) to **Redirect URLs**.
-4. *(Optional)* In **Authentication → Providers**, enable **Google** if you want Google sign-in alongside Email Magic Links:
-   - In Google Cloud Console (**APIs & Services → Credentials → OAuth client ID → Web application**), add `https://<your-project-ref>.supabase.co/auth/v1/callback` under **Authorized redirect URIs**.
-   - Paste the Google **Client ID** and **Client Secret** into **Authentication → Providers → Google** in Supabase and save.
-5. Copy `.env.example` to `.env` and fill in your project URL and anon key:
-
-```bash
-cp .env.example .env
-```
-
-```env
-VITE_SUPABASE_URL=https://your-project-id.supabase.co
-VITE_SUPABASE_ANON_KEY=your-anon-public-key
-```
-
-6. Restart `npm run dev`.
+Follow the [step-by-step Supabase guide](docs/supabase.md) to create your own development database, run the schema, set up redirects and fill in `.env.local`. It includes Windows and macOS/Linux commands, a sign-in check and troubleshooting. You can skip this step for Guest Solo.
 
 ---
 
