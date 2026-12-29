@@ -10,7 +10,7 @@ You can work on the timer, garden, history, accessibility and documentation with
 2. From the start date, comment on an open task with a short plan. For example, “I’d like to take this. I’ll check the volume label with the arrow keys and verify the saved value after reload.”
 3. Wait for assignment by [@Kruthica](https://github.com/Kruthica) before working on an event task. If you get stuck or need to step away, leave a comment so someone can help or take over.
 
-For a new idea or bug, [search existing issues](https://github.com/Kruthica/StudyGarden/issues) first. Use the issue forms to describe the problem and discuss scope before making a large change. Maintainers apply the event label.
+For a new idea or bug, [search existing issues](https://github.com/Kruthica/StudyGarden/issues) first. Use the [issue forms](https://github.com/Kruthica/StudyGarden/issues/new/choose) to describe the problem and discuss scope before making a large change. Maintainers apply the event label.
 
 ## Run your fork
 
@@ -31,11 +31,25 @@ Open the URL printed by Vite. Choose **Continue as guest → Study Solo → 10 s
 - **Optional features** — For sign-in or room work, follow the [README setup](README.md) using a separate development Supabase project. Treat every `VITE_` variable as public. Never include a service role key, private tokens, real invite links or user data in a change or screenshot.
 - **Audio** — The MP3 is optional. See [local audio setup](public/audio/README.md). Keep local recordings out of commits.
 
+## Setup help
+
+- **Wrong Node version** — Check `node -v`. If you use nvm, run `nvm install` and `nvm use` from the checkout. The [.nvmrc](.nvmrc) file selects the same Node version as CI.
+- **Vite opens a different port** — Use the address printed in your terminal. Update the redirect URL in your own Supabase project if you are testing sign-in.
+- **Missing audio or sign-in configuration** — Guest Solo works without either. Use the 10-second preset to check your installation.
+- **Still stuck?** [Ask for setup help](https://github.com/Kruthica/StudyGarden/issues/new?template=question.yml). Share the failing step and a redacted error message.
+
 ## Check your change
 
-- Run `npm run build` and the relevant [manual checks](README.md#manual-test-checklist). Use a fresh browser profile for tests that alter storage. Report any checks you could not run.
+Run the same checks as GitHub Actions from the project root.
+
+```sh
+npm test
+npm run build
+```
+
+- Run the relevant [manual checks](README.md#manual-test-checklist). Use a fresh browser profile for tests that alter storage. Report any checks you could not run.
 - For UI changes, try a narrow screen and keyboard navigation. Include a screenshot or a short description of the before and after behavior.
-- For new Node tests, run `node --test` and check that the intended tests actually ran. There is no `npm test` script.
+- Add tests as `test/*.test.js` using Node’s built-in test runner. See [the storage tests](test/storage.test.js) for examples. To run a single file, use `node --test test/storage.test.js`.
 - Match the existing React and JavaScript style. Keep the diff focused and explain any new dependencies. Run `git diff --check` and review `git status` before committing.
 
 ## Open a pull request
@@ -43,3 +57,12 @@ Open the URL printed by Vite. Choose **Continue as guest → Study Solo → 10 s
 Stage only your intended files, commit with a descriptive message and push your branch with `git push -u origin HEAD`. Open a pull request against **Kruthica/StudyGarden → main**. Write `Closes #123` using the actual issue number, explain the change, and include your test results. Push review fixes to the same branch.
 
 Only submit work you have permission to share under the [MIT License](LICENSE). Credit any third-party material and include its applicable license terms.
+
+## Start another issue
+
+After your previous changes are committed and your working tree is clean, start a fresh branch from the latest upstream commit. Replace `fix/issue-123` with your own branch name.
+
+```sh
+git fetch upstream
+git switch --no-track -c fix/issue-123 upstream/main
+```

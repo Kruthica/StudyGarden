@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Find an unassigned Winter of Code task
+    url: https://github.com/Kruthica/StudyGarden/issues?q=is%3Aopen+is%3Aissue+label%3Awoc-2027+no%3Aassignee
+    about: Request assignment on an existing task from January 16, 2027.
+  - name: Report a security concern
+    url: https://github.com/Kruthica/StudyGarden/blob/main/SECURITY.md
+    about: Read the reporting instructions before sharing any sensitive information.

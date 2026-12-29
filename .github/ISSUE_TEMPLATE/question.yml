@@ -1,0 +1,26 @@
+name: Contributor setup help
+description: Ask for help installing, running or testing the project.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [contribution guide](https://github.com/Kruthica/StudyGarden/blob/main/CONTRIBUTING.md) first. Leave out tokens, email addresses, room codes and environment file contents.
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and tool versions
+      description: Include the output of `node -v` and `npm -v` if available.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Where are you stuck?
+      description: Include the step, what you expected and any relevant error text with private information removed.
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: What have you tried so far?

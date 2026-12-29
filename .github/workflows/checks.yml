@@ -19,9 +19,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version-file: .nvmrc
       - run: npm ci
+      - run: npm test
       - run: npm run build
-      - name: Run Node tests when present
-        if: hashFiles('test/**/*.test.js') != ''
-        run: node --test
