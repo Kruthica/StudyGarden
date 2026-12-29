@@ -1,5 +1,7 @@
 # StudyGarden
 
+[![StudyGarden checks](https://github.com/Kruthica/StudyGarden/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Kruthica/StudyGarden/actions/workflows/checks.yml)
+
 > *Study together, grow together.*
 
 StudyGarden is a calm, sketchbook-inspired focus timer for college students. Finish focus sessions to grow hand-drawn plants in your personal garden—solo as a guest or synced with an account—or join a live study room with friends via Supabase.
@@ -82,7 +84,9 @@ VITE_SUPABASE_ANON_KEY=your-anon-public-key
 
 ---
 
-## Production Build
+## Tests and production build
+
+Run `npm test` for the Node.js test suite. The tests run locally without a Supabase account. Use the following commands to build and preview the production app.
 
 ```bash
 npm run build
